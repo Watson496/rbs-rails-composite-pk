@@ -34,3 +34,8 @@
 
 /public/assets
 
+# Ignore Ruby LSP local cache
+/.ruby-lsp/
+
+.DS_Store
+

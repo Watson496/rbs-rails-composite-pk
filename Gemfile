@@ -59,4 +59,5 @@ group :development do
   gem "web-console"
 
   gem "rbs_rails", "~> 0.13.1"
+  gem "steep", require: false
 end

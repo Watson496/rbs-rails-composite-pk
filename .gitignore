@@ -8,6 +8,9 @@
 /.bundle
 /vendor/bundle
 
+# Ignore rbs collection cache.
+/.gem_rbs_collection
+
 # Ignore all environment files.
 /.env*
 
